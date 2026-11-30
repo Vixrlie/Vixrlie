@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="96" viewBox="0 0 840 96" fill="none">
+  <rect x="0.75" y="0.75" width="838.5" height="94.5" rx="12" fill="#fdf4f5" stroke="#9f1239" stroke-width="1.5"/>
+  <rect x="0.75" y="18" width="3.5" height="60" rx="1.75" fill="#9f1239"/>
+  <text x="26" y="42" fill="#4a3237" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">
+    Informatics undergrad in Bandung focused on <tspan fill="#1f1215" font-weight="600">Software Engineering &amp; Systems</tspan> (Go, C++, PostgreSQL, IoT),
+  </text>
+  <text x="26" y="68" fill="#4a3237" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">
+    <tspan fill="#1f1215" font-weight="600">ML &amp; Data Science</tspan> (from-scratch models &amp; Gemini AI pipelines), and growing into <tspan fill="#be123c" font-weight="600">Cybersecurity</tspan>.
+  </text>
+</svg>

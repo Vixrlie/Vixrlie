@@ -1,16 +1,33 @@
+<h1 align="center">Hi, I'm Vixrlie</h1>
+<h3 align="center">Informatics Undergrad · Bandung | Software Engineering · ML &amp; Data Science · Cybersecurity</h3>
+
+<p align="center">
+  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-9f1239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/your-handle/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-be123c?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <img alt="Vixrlie" src="./assets/banner-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <img alt="" src="./assets/divider-light.svg" width="100%" />
   </picture>
 </div>
 
-<h3 align="center">Focus</h3>
+<h3 align="center">About Me</h3>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/summary-dark.svg" />
-    <img alt="Focus areas" src="./assets/summary-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <img alt="About Me" src="./assets/about-light.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <img alt="" src="./assets/divider-light.svg" width="100%" />
   </picture>
 </div>
 
@@ -18,8 +35,17 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,ts,js,py,cpp,postgres,react,vite,nodejs,docker,sklearn,linux,git&theme=dark" />
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=go,ts,js,py,cpp,postgres,react,vite,nodejs,docker,sklearn,linux,git&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/techstack-dark.svg" />
+    <img alt="Tech Stack" src="./assets/techstack-light.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <img alt="" src="./assets/divider-light.svg" width="100%" />
   </picture>
 </div>
 
@@ -64,25 +90,43 @@
   </a>
   <br /><br />
   <a href="https://github.com/ethj0r/IF3170_G06_JensensLeatherJackets">
-    <img alt="3D Bin Packing Optimization" src="https://img.shields.io/badge/Also_Built-3D_Bin--Packing_(GA_%2F_SA_%2F_HC)-1f6feb?style=flat-square" />
+    <img alt="3D Bin Packing Optimization" src="https://img.shields.io/badge/Also_Built-3D_Bin--Packing_(GA_%2F_SA_%2F_HC)-9f1239?style=flat-square" />
   </a>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <img alt="" src="./assets/divider-light.svg" width="100%" />
+  </picture>
 </div>
 
 <h3 align="center">GitHub Stats</h3>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Vixrlie&show_icons=true&hide_border=true&bg_color=161b22&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3&border_radius=12" />
-    <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Vixrlie&show_icons=true&hide_border=true&bg_color=f6f8fa&title_color=0969da&icon_color=1a7f37&text_color=1f2328&border_radius=12" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Vixrlie&show_icons=true&bg_color=160e10&border_color=f43f5e&title_color=f43f5e&icon_color=dc2626&text_color=faf2f2&border_radius=12" />
+    <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Vixrlie&show_icons=true&bg_color=fdf4f5&border_color=9f1239&title_color=9f1239&icon_color=be123c&text_color=1f1215&border_radius=12" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Vixrlie&layout=compact&hide_border=true&bg_color=161b22&title_color=58a6ff&text_color=e6edf3&border_radius=12" />
-    <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vixrlie&layout=compact&hide_border=true&bg_color=f6f8fa&title_color=0969da&text_color=1f2328&border_radius=12" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Vixrlie&layout=compact&langs_count=7&bg_color=160e10&border_color=f43f5e&title_color=f43f5e&text_color=faf2f2&border_radius=12" />
+    <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vixrlie&layout=compact&langs_count=7&bg_color=fdf4f5&border_color=9f1239&title_color=9f1239&text_color=1f1215&border_radius=12" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Vixrlie&hide_border=true&background=161b22&ring=58a6ff&fire=3fb950&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&currStreakNum=f0f6fc&sideNums=f0f6fc&border_radius=12" />
-    <img height="165" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=Vixrlie&hide_border=true&background=f6f8fa&ring=0969da&fire=1a7f37&currStreakLabel=0969da&sideLabels=57606a&dates=57606a&currStreakNum=1f2328&sideNums=1f2328&border_radius=12" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Vixrlie&background=160e10&border=f43f5e&ring=dc2626&fire=f43f5e&currStreakLabel=f43f5e&sideLabels=a89095&dates=a89095&currStreakNum=faf2f2&sideNums=faf2f2&border_radius=12" />
+    <img height="165" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=Vixrlie&background=fdf4f5&border=9f1239&ring=9f1239&fire=be123c&currStreakLabel=9f1239&sideLabels=6b4c52&dates=6b4c52&currStreakNum=1f1215&sideNums=1f1215&border_radius=12" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <img alt="" src="./assets/divider-light.svg" width="100%" />
   </picture>
 </div>
 
