@@ -2,8 +2,8 @@
 <h3 align="center">Informatics Undergrad · Bandung | Software Engineering · ML &amp; Data Science · Cybersecurity</h3>
 
 <p align="center">
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-9f1239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/your-handle/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-be123c?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:vinctlie06@gmail.com"><img src="https://img.shields.io/badge/Email-9f1239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/vincent-rionarlie/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-be123c?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <div align="center">
